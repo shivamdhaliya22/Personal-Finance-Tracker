@@ -6,6 +6,10 @@ A simple and user-friendly personal finance tracking application built with Pyth
 
 Personal Finance Tracker helps users manage their income and expenses in one place. It calculates total income, expenses, balance, savings rate, and provides spending insights.
 
+## 🌐 Live Demo
+
+👉 [Open Personal Finance Tracker](https://personal-finance-tracker-d7sfkhtxgpmkrvvzumz9qb.streamlit.app/)
+
 ## ✨ Features
 
 - ➕ Add income and expense transactions
